@@ -8,8 +8,8 @@
 **Tagline:** Send now. They claim when ready. You reclaim if they don't.
 
 **Links**
-- Live demo (testnet): [DEPLOYED URL]
-- Source code: [PUBLIC REPO URL]
+- Live demo (testnet): https://naomi448.github.io/orbitclaim/
+- Source code: https://github.com/naomi448/orbitclaim
 - Demo video (silent, English captions): [VIDEO URL]
 
 ## Description

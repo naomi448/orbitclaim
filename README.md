@@ -15,6 +15,9 @@ they claim when they are ready, from a link or QR code. No smart contract,
 no custodian, no escrow service: the claim predicates are enforced by the
 Stellar protocol itself.
 
+**Live demo (Stellar testnet):** https://naomi448.github.io/orbitclaim/  
+**Source:** https://github.com/naomi448/orbitclaim
+
 ![OrbitClaim landing page](screenshots/landing.png)
 
 ## The problem
