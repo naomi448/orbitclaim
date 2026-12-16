@@ -1,0 +1,54 @@
+{
+  "ranAt": "2026-12-16T01:43:21.185Z",
+  "network": "stellar-testnet",
+  "steps": [
+    {
+      "step": "funded",
+      "sender": "GDEYAAE6ZM736BNTZIUH54QOCAREYGPLWGBF5BQ65UWSIV4H4EUHMOAZ",
+      "recipient": "GC4FBZTYVX2OI72CAQN7V4WASSAXWX5XPOGZPXAMLNZXJ6KAASCMDYDN",
+      "senderBalance": "10000.0000000"
+    },
+    {
+      "step": "create-claimable",
+      "hash": "9c7363719dfd67ecea42c9f19c0b0a58cc76cef3a31bd7229856c73bdea980ec",
+      "balanceId": "00000000e3de3617bb820989d85b63bc36e70ea0e8f96d1d1e40a2d85cc9471bb8602050",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/9c7363719dfd67ecea42c9f19c0b0a58cc76cef3a31bd7229856c73bdea980ec"
+    },
+    {
+      "step": "horizon-read-ok",
+      "amount": "7.0000000",
+      "asset": "XLM",
+      "expiryEpoch": 1797389017
+    },
+    {
+      "step": "claimant-list-ok",
+      "count": 1
+    },
+    {
+      "step": "recipient-claims",
+      "hash": "5825109eae273e939d2be6a716ea2d7b313ee514389154b1496423ad19f8f1ed",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/5825109eae273e939d2be6a716ea2d7b313ee514389154b1496423ad19f8f1ed",
+      "recipientBalanceBefore": 10000,
+      "recipientBalanceAfter": 10006.99999
+    },
+    {
+      "step": "settled-after-claim"
+    },
+    {
+      "step": "create-short-expiry",
+      "hash": "4237ce8c004003470f0d80b66dd67fd6b7e628fa03ffd240882675f9f9ffca03",
+      "balanceId": "00000000df1727d293d2f61bccf4805c5665a3d24b83bc8a46f1a32dfd793e9f0b3d91a5",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/4237ce8c004003470f0d80b66dd67fd6b7e628fa03ffd240882675f9f9ffca03",
+      "expiryEpoch": 1797385506
+    },
+    {
+      "step": "sender-reclaims",
+      "hash": "c4c12060a9bb88a2c5721d859ca0c52bc28f559ea5e45eeb6fd0ad7bccbb670c",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/c4c12060a9bb88a2c5721d859ca0c52bc28f559ea5e45eeb6fd0ad7bccbb670c",
+      "senderBalanceAfter": "9992.9999700"
+    },
+    {
+      "step": "settled-after-reclaim"
+    }
+  ]
+}

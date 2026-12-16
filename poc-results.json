@@ -1,0 +1,34 @@
+{
+  "network": "testnet",
+  "runAt": "2026-12-11T05:18:02.699Z",
+  "sender": "GBI6SRKQOOHHBLW22WSH6ZVZFC5JIBBMLQBAAYQDC6EC4HBNZOR7QY3X",
+  "recipient": "GAAB3RGEXIFA6R4HUUKEE7XY6YLVPAVPAXAO4GBOB5I465MESVV5GUWJ",
+  "steps": {
+    "createForClaim": {
+      "amountXlm": "5",
+      "expiryEpoch": 1796969882,
+      "txHash": "83459b7a2e90092eefc1619bdb84477bc4f85c5b436a1248b2eb950b793e9ee6",
+      "balanceId": "0000000088021367c01f3f598506d622610794b8fdecd8ecf452e4e8df8898e2513b7bcf",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/83459b7a2e90092eefc1619bdb84477bc4f85c5b436a1248b2eb950b793e9ee6"
+    },
+    "recipientClaim": {
+      "txHash": "a2ed4f2fde74b0fd57a7c0e5ad7422152cbf78208333f41441ce2095966779e0",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/a2ed4f2fde74b0fd57a7c0e5ad7422152cbf78208333f41441ce2095966779e0"
+    },
+    "createForReclaim": {
+      "amountXlm": "3",
+      "expiryEpoch": 1796966365,
+      "txHash": "a06de9a677c8db3929ecd18432fd1c5a9562819f790edcb0b57c4fb61fda3f87",
+      "balanceId": "000000006cf0b1a6e15f5c75afd4cf361272416bd2d4f33671ebd77c5722e3b5be5a1101",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/a06de9a677c8db3929ecd18432fd1c5a9562819f790edcb0b57c4fb61fda3f87"
+    },
+    "senderReclaim": {
+      "txHash": "d5843a064022b1633eb9afd2b604782f6ad2eac1d9645ce48c3ade29daa4ae3e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d5843a064022b1633eb9afd2b604782f6ad2eac1d9645ce48c3ade29daa4ae3e"
+    }
+  },
+  "accounts": {
+    "sender": "https://stellar.expert/explorer/testnet/account/GBI6SRKQOOHHBLW22WSH6ZVZFC5JIBBMLQBAAYQDC6EC4HBNZOR7QY3X",
+    "recipient": "https://stellar.expert/explorer/testnet/account/GAAB3RGEXIFA6R4HUUKEE7XY6YLVPAVPAXAO4GBOB5I465MESVV5GUWJ"
+  }
+}
